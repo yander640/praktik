@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* Кнопки - базовые стили */
+  .btn {
+    @apply inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer border-2 border-transparent;
+    @apply text-base h-12 px-5;
+  }
+
+  .btn:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  /* Primary кнопка - основная акцентная */
+  .btn-primary {
+    @apply bg-primary-600 text-white border-primary-600;
+    @apply hover:bg-primary-700 hover:border-primary-700 hover:-translate-y-0.5;
+    @apply focus:ring-primary-500;
+    @apply active:translate-y-0 active:shadow-none;
+    box-shadow: 0 1px 3px rgba(72, 101, 129, 0.2);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    box-shadow: 0 4px 12px rgba(72, 101, 129, 0.3);
+  }
+
+  /* Secondary кнопка - вторичная */
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 border-gray-200;
+    @apply hover:bg-gray-300 hover:border-gray-300 hover:-translate-y-0.5;
+    @apply focus:ring-gray-500;
+    @apply active:translate-y-0;
+  }
+
+  /* Outline кнопка - контурная */
+  .btn-outline {
+    @apply bg-transparent text-primary-600 border-primary-600;
+    @apply hover:bg-primary-600 hover:text-white hover:-translate-y-0.5;
+    @apply focus:ring-primary-500;
+    @apply active:translate-y-0 active:shadow-none;
+  }
+
+  .btn-outline:hover:not(:disabled) {
+    box-shadow: 0 4px 12px rgba(72, 101, 129, 0.2);
+  }
+
+  /* Ghost кнопка - призрачная */
+  .btn-ghost {
+    @apply bg-transparent text-primary-600 border-transparent;
+    @apply hover:bg-gray-100 hover:-translate-y-0.5;
+    @apply focus:ring-primary-500;
+    @apply active:translate-y-0;
+  }
+
+  /* Danger кнопка - опасная/удаление */
+  .btn-danger {
+    @apply bg-red-600 text-white border-red-600;
+    @apply hover:bg-red-700 hover:border-red-700 hover:-translate-y-0.5;
+    @apply focus:ring-red-500;
+    @apply active:translate-y-0 active:shadow-none;
+  }
+
+  .btn-danger:hover:not(:disabled) {
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+  }
+
+  /* Success кнопка - успешная */
+  .btn-success {
+    @apply bg-green-600 text-white border-green-600;
+    @apply hover:bg-green-700 hover:border-green-700 hover:-translate-y-0.5;
+    @apply focus:ring-green-500;
+    @apply active:translate-y-0 active:shadow-none;
+  }
+
+  .btn-success:hover:not(:disabled) {
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3);
+  }
+
+  /* Warning кнопка - предупреждение */
+  .btn-warning {
+    @apply bg-amber-500 text-white border-amber-500;
+    @apply hover:bg-amber-600 hover:border-amber-600 hover:-translate-y-0.5;
+    @apply focus:ring-amber-400;
+    @apply active:translate-y-0 active:shadow-none;
+  }
+
+  .btn-warning:hover:not(:disabled) {
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+  }
+
+  /* White кнопка */
+  .btn-white {
+    @apply bg-white text-primary-600 border-gray-300;
+    @apply hover:bg-gray-50 hover:-translate-y-0.5;
+    @apply focus:ring-white;
+    @apply active:translate-y-0;
+  }
+
+  /* Размеры кнопок */
+  .btn-sm {
+    @apply text-sm h-10 px-4;
+  }
+
+  .btn-lg {
+    @apply text-lg h-14 px-6;
+  }
+
+  .btn-xl {
+    @apply text-xl h-16 px-8;
+  }
+
+  /* Кнопка на всю ширину */
+  .btn-block {
+    @apply w-full;
+  }
+
+  /* Карточка */
+  .card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-lg;
+  }
+
+  /* Поле ввода */
+  .input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+  }
+
+  .input:disabled {
+    @apply bg-gray-100 cursor-not-allowed;
+  }
+
+  /* Контейнер */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@vladimir-mebel/ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles": "./src/styles/variables.css"
+  },
+  "scripts": {
+    "build": "vue-tsc --noEmit",
+    "dev": "vue-tsc --watch --noEmit",
+    "lint": "eslint . --ext .vue,.ts"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vue": "^3.4.0",
+    "typescript": "^5.4.0",
+    "vue-tsc": "^2.0.0"
+  }
+}

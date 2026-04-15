@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm run *)",
+      "Bash(mongod *)",
+      "Bash(npm run *)",
+      "Bash(timeout *)",
+      "Bash(mongosh *)",
+      "Bash(net *)",
+      "Bash(findstr *)",
+      "Bash(tasklist)",
+      "Bash(curl *)",
+      "Bash(pnpm install)",
+      "Bash(npx *)",
+      "Bash(select-object *)",
+      "Bash(taskkill *)",
+      "Bash(pnpm list *)"
+    ]
+  },
+  "$version": 3
+}
